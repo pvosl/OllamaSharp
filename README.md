@@ -21,15 +21,15 @@ OllamaSharp provides .NET bindings for the [Ollama API](https://github.com/jmorg
 
 ## 📖 Documentation
 
-| Topic | Description |
-|---|---|
-| [Getting started](https://awaescher.github.io/OllamaSharp/docs/getting-started.html) | Installation, client setup and first steps |
-| [Chat and Generate](https://awaescher.github.io/OllamaSharp/docs/chat-and-generate.html) | `Chat` class, `GenerateAsync`, streaming, images, structured output, thinking models |
-| [Model Management](https://awaescher.github.io/OllamaSharp/docs/model-management.html) | List, pull, push, copy, delete, show, embed |
-| [Tool support](https://awaescher.github.io/OllamaSharp/docs/tool-support.html) | Function calling with source generators |
-| [Advanced Configuration](https://awaescher.github.io/OllamaSharp/docs/advanced-configuration.html) | Configuration options that go beyond the basics |
-| [Native AOT support](https://awaescher.github.io/OllamaSharp/docs/native-aot-support.html) | Ahead-of-Time compilation guidance |
-| [API reference](https://awaescher.github.io/OllamaSharp/api/OllamaSharp.html) | Full auto-generated API docs |
+| Topic                                                                                              | Description                                                                          |
+|----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| [Getting started](https://awaescher.github.io/OllamaSharp/docs/getting-started.html)               | Installation, client setup and first steps                                           |
+| [Chat and Generate](https://awaescher.github.io/OllamaSharp/docs/chat-and-generate.html)           | `Chat` class, `GenerateAsync`, streaming, images, structured output, thinking models |
+| [Model Management](https://awaescher.github.io/OllamaSharp/docs/model-management.html)             | List, pull, push, copy, delete, show, embed                                          |
+| [Tool support](https://awaescher.github.io/OllamaSharp/docs/tool-support.html)                     | Function calling with source generators                                              |
+| [Advanced Configuration](https://awaescher.github.io/OllamaSharp/docs/advanced-configuration.html) | Configuration options that go beyond the basics                                      |
+| [Native AOT support](https://awaescher.github.io/OllamaSharp/docs/native-aot-support.html)         | Ahead-of-Time compilation guidance                                                   |
+| [API reference](https://awaescher.github.io/OllamaSharp/api/OllamaSharp.html)                      | Full auto-generated API docs                                                         |
 
 ## Usage
 
@@ -37,7 +37,7 @@ OllamaSharp wraps each Ollama API endpoint in awaitable methods that fully suppo
 
 The following list shows a few simple code examples.
 
-ℹ **Try our full featured [demo application](./demo) that's included in this repository**
+ℹ **Try our full-featured [demo application](./demo) that's included in this repository**
 
 ### Initializing
 
@@ -110,7 +110,7 @@ You can also set a **system prompt**, send **images** for vision models, request
 
 Microsoft built an abstraction library to streamline the usage of different AI providers. This is a really interesting concept if you plan to build apps that might use different providers, like ChatGPT, Claude and local models with Ollama.
 
-I encourage you to read their accouncement [Introducing Microsoft.Extensions.AI Preview – Unified AI Building Blocks for .NET](https://devblogs.microsoft.com/dotnet/introducing-microsoft-extensions-ai-preview/).
+I encourage you to read their announcement [Introducing Microsoft.Extensions.AI Preview – Unified AI Building Blocks for .NET](https://devblogs.microsoft.com/dotnet/introducing-microsoft-extensions-ai-preview/).
 
 OllamaSharp is the first full implementation of their `IChatClient` and `IEmbeddingGenerator` that makes it possible to use Ollama just like every other chat provider.
 
